@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Skill Bars</title>
+  <style>
+    body { background: #f0f2f5; height: 100vh; display: flex; justify-content: center; align-items: center; margin: 0; }
+    .skills { width: 300px; }
+    .bar { height: 20px; background: #ddd; border-radius: 10px; margin: 10px 0; overflow: hidden; }
+    .fill { height: 100%; background: #8a2be2; width: 0; transition: width 1.5s ease; }
+    .fill.html { width: 90%; background: #e34c26; }
+    .fill.css { width: 85%; background: #264de4; }
+    .fill.js { width: 75%; background: #f0db4f; color: #333; }
+  </style>
+</head>
+<body>
+  <div class="skills">
+    <div class="bar"><div class="fill html"></div></div>
+    <div class="bar"><div class="fill css"></div></div>
+    <div class="bar"><div class="fill js"></div></div>
+  </div>
+</body>
+</html>
